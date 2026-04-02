@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Moirai+One&family=Pacifico&display=swap');
+:root
+{
+   --color1:#fff;
+   --color2:#4473b0;
+   --color3:#000000;
+   --color4:#004aad;
+   --color5:#0A437F;
+   --color6:#13eaefd9;
+   --color7:transparent;
+   --color8:rgb(188, 187, 187);
+   --color9:rgb(139, 136, 136);
+   --color10:brown;
+   --color11:rgba(255, 255, 255, 0.8);
+   --color12:#565656;
+   --color13:rgb(237 237 237);
+   --color14:#666666;
+   --color15:#08336c;
+   --color16:#f00;
+   --headerbackground3:#000000;
+   --color7:transparent;
+   --size1:15px;
+   --size2:20px;
+   --size3:25px;
+   --size4:30px;
+   --size5:17px;
+   --size6:13px;
+   --size7:11px;
+   --size8:14px;
+   --size9:12px;
+   --transittion1: all 0.2s linear;
+}
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+    width: 100%;
+    width: 100%;
+    background-color: var(--color1);
+}
+.header
+{
+    height: 90px;
+    background-color: #0e4274;
+    color: var(--color1);
+    display: flex;
+     justify-content: space-between;
+     font-size: 25px;
+   font-family: 'Pacifico', cursive;
+   font-weight: bold;
+   cursor: pointer;
+   line-height: 90px;
+}
+.containers
+{
+width: 100%;
+height: 100%;
+ display: flex;
+}
+.tilte
+{
+   margin-left: 20px;
+}
+.logout
+{
+   margin-right: 25px;
+}
+.menu_management
+{
+   height:690px;
+    min-width: 250px;
+      list-style: none;
+    cursor: pointer;
+     background-color: #faebef;
+     margin-right: 15px;
+     padding-left: 1rem !important;
+}
+ul
+{
+    margin-bottom: 0rem !important;
+}
+ul li 
+{
+   padding: 20px 0 15px 0;
+}
+ul li a
+{
+    text-decoration: none;
+    color: #0e4274;
+    font-size: 16px;
+   font-weight: bold;
+}
+/* table*/
+.table_category
+{
+    width: 100%;
+}
+h1
+{
+    margin-top: 5px;
+    font-family: ui-monospace; 
+    font-size: 25px;
+}
+table
+{
+    width: 100%;
+    border: none;
+    font-family: 'Times New Roman', Times, serif;
+    /* an boder di */
+    border-collapse:collapse ;
+    margin-top: 10px;
+}
+#list_product
+{
+    border: 2px solid #faebef;
+}
+thead th,
+tbody td
+{
+    padding: 15px 5px;
+    text-align: left;
+    position: relative;
+}
+th, td
+{
+    background: #ffffff33;
+    border: none;
+    color: rgb(15, 14, 14);
+}
+td img
+{
+    width: 150px;
+    height: 100px;
+}
+thead th
+{
+    background: #faebef;
+    font-weight: bold;
+    color: #0e4274;
+}
+
+#box_add_product
+{
+ width: 100%;
+     display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.box_one tr td input, .box_two tr td input, .box_two tr td textarea,.box_two tr td select
+{
+    width: 250px;
+    height: 40px;
+}
+.action_click
+{
+    display: flex;
+    text-align: center;
+    padding: 5px 20px 10px 5px;
+}
+.click_button
+{
+  padding: 9px 9px !important;
+   border-radius: 5px;
+    font-size: var(--size8);
+     color: var(--color1);
+     margin: 5px;
+     border: none;
+}
+.click_add
+{
+         color: var(--color1);
+          background: var(--color15);
+          border: none;
+        font-family: ui-monospace;
+}
+.click_view 
+{
+  text-decoration: none;
+    font-size: var(--size8);
+ background: green;
+   font-family: ui-monospace;
+}
+.click_exit
+{
+width: 100px;
+ background: #a60606;;
+text-align: center;
+}
+.click_exit a
+{
+    text-decoration: none;
+    font-family: ui-monospace;
+    font-weight: bold;
+     color: var(--color1);
+}
+.click_update
+{
+          background: #ea6f3b;
+        font-family: ui-monospace;
+}
+/* menu_management */
+.menu_management.hidden
+{
+    display: none;
+    transition: 0.2s;
+}
+
+.order-box{
+    position:relative;
+    display:inline-block;
+}
+
+#order-dropdown{
+    display:none;
+    position:absolute;
+    top:70px;
+    right:0;
+    width:300px;
+    background:white;
+    color: var(--color3); 
+    border:1px solid #ccc;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+    padding:10px;
+    z-index:1000;
+        line-height: 25px;
+}
+
+.order-box:hover #order-dropdown{
+    display:block;
+}
+
+.order-item{
+    border-bottom:1px solid #eee;
+    padding:5px;
+    font-size:14px;
+}
